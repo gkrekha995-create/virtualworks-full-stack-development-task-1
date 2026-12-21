@@ -1,1 +1,45 @@
 
+# Coffee Rating Application
+
+## Project Description
+A simple Coffee Rating Application built using Python Flask, HTML, CSS, JavaScript and SQLite.
+
+Users can vote for their favourite coffee. Each vote is stored in the SQLite database.
+
+## Features
+- Display different coffee items.
+- Vote for your favourite coffee.
+- Store votes in SQLite database.
+- Display updated vote counts.
+- Sort coffees by votes.
+- Highlight the highest-rated coffee.
+
+## Technologies Used
+- Python
+- Flask
+- SQLite
+- HTML
+- CSS
+- JavaScript
+
+## How to Run
+
+1. Install Python.
+2. Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+3. Run the application:
+
+```bash
+python app.py
+```
+
+4. Open your browser and visit:
+
+`http://127.0.0.1:5000`
+
+## Author
+Student - Full Stack Development Internship
